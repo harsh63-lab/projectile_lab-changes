@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projectile Lab — Engineering Mechanics (ESC-104) | AISSMS COE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- Academic Cover Section -->
+    <header class="cover-card" aria-label="Course and Team Information">
+      <div class="institute-banner">
+        <!-- Left Academic Crest Emblem -->
+        <div class="crest crest-left" aria-hidden="true">
+          <svg viewBox="0 0 100 120" class="crest-svg">
+            <path d="M10,12 L90,12 L90,64 C90,90 50,108 50,108 C50,108 10,90 10,64 Z" fill="#fff8ec" stroke="#b91c1c" stroke-width="4" />
+            <path d="M16,18 L84,18 L84,62 C84,84 50,100 50,100 C50,100 16,84 16,62 Z" fill="none" stroke="#d97706" stroke-width="2" />
+            <circle cx="50" cy="48" r="22" fill="#991b1b" opacity="0.12" />
+            <path d="M35,74 L50,30 L65,74 Z" fill="#991b1b" />
+            <circle cx="50" cy="36" r="7" fill="#d97706" />
+            <path d="M14,94 Q50,112 86,94 L82,104 Q50,118 18,104 Z" fill="#b91c1c" />
+            <text x="50" y="103" text-anchor="middle" fill="#ffffff" font-size="7.5" font-weight="700" font-family="Inter, sans-serif">AISSMS</text>
+          </svg>
+        </div>
+
+        <!-- Center College Header -->
+        <div class="institute-text">
+          <div class="college-brand">AISSMS</div>
+          <div class="college-subbrand">COLLEGE OF ENGINEERING</div>
+          <div class="college-motto">ज्ञानम् सकलजनहिताय</div>
+          <p class="college-affiliation">
+            An Autonomous Institute Affiliated to Savitribai Phule Pune University<br />
+            Approved by AICTE, New Delhi and Recognised by Govt. of Maharashtra
+          </p>
+          <p class="college-accreditation">
+            Accredited by NAAC with "A+" Grade | NBA - 7 UG Programmes
+          </p>
+        </div>
+
+        <!-- Right Academic Crest Emblem -->
+        <div class="crest crest-right" aria-hidden="true">
+          <svg viewBox="0 0 100 120" class="crest-svg">
+            <path d="M10,12 L90,12 L90,64 C90,90 50,108 50,108 C50,108 10,90 10,64 Z" fill="#fff8ec" stroke="#b91c1c" stroke-width="4" />
+            <path d="M16,18 L84,18 L84,62 C84,84 50,100 50,100 C50,100 16,84 16,62 Z" fill="none" stroke="#d97706" stroke-width="2" />
+            <rect x="40" y="34" width="20" height="40" rx="4" fill="#991b1b" />
+            <circle cx="50" cy="28" r="6" fill="#d97706" />
+            <path d="M30,74 L70,74" stroke="#d97706" stroke-width="3" stroke-linecap="round" />
+            <path d="M14,94 Q50,112 86,94 L82,104 Q50,118 18,104 Z" fill="#b91c1c" />
+            <text x="50" y="103" text-anchor="middle" fill="#ffffff" font-size="7" font-weight="700" font-family="Inter, sans-serif">SINCE 1917</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="academic-meta">
+        <p class="dept-name">Department of Engineering Sciences and Humanities</p>
+        <h2 class="course-title">Engineering Mechanics</h2>
+        <p class="course-code">(ESC-104)</p>
+        <p class="assessment-tag">CCA - 2</p>
+        <p class="topic-line">Topic : Projection of Projectile Motion</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="student-table">
+          <thead>
+            <tr>
+              <th>SR. NO.</th>
+              <th>ROLL NO.</th>
+              <th>NAME OF STUDENT</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="mono">26VL016</td>
+              <td>Chinmay Lohokare</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="mono">26VL017</td>
+              <td>Disha Powar</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="mono">26VL018</td>
+              <td>Divya Patil</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="mono">26VL019</td>
+              <td>Harsh Pimpalapure</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="mono">26VL020</td>
+              <td>Kavya Khopkar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="guided-by">Guided by: <strong>MRS. MERILYN D'CRUZ</strong></p>
+    </header>
+
+    <!-- Main Projectile Lab Section -->
+    <main class="lab-section">
+      <div class="lab-header">
+        <h1>Projectile Lab</h1>
+        <p class="lab-subtitle">
+          Engineering Mechanics, kinematics of a particle. Set the launch parameters, explore the
+          textbook parabolic trajectory, and read the worked solution below the drawing.
+        </p>
+      </div>
+
+      <div class="lab-grid">
+        <!-- Left Sidebar: Launch Controls -->
+        <aside class="card launch-card" aria-label="Launch Parameters">
+          <h2 class="card-title">Launch</h2>
+
+          <div class="preset-grid" role="group" aria-label="Launch Presets">
+            <button type="button" class="preset-btn" data-preset="football">Football kick</button>
+            <button type="button" class="preset-btn" data-preset="cliff">Cliff throw</button>
+            <button type="button" class="preset-btn" data-preset="moon">Moon shot</button>
+            <button type="button" class="preset-btn" data-preset="cricket">Cricket six</button>
+          </div>
+
+          <div class="control-group">
+            <div class="control-label-row">
+              <label for="speed-slider">SPEED V<sub>0</sub></label>
+              <span id="speed-value" class="control-readout">30.0 m/s</span>
+            </div>
+            <input
+              id="speed-slider"
+              type="range"
+              min="1"
+              max="100"
+              step="0.5"
+              value="30"
+              class="range-input"
+            />
+          </div>
+
+          <div class="control-group">
+            <div class="control-label-row">
+              <label for="angle-slider">ANGLE &theta;</label>
+              <span id="angle-value" class="control-readout">45.0&deg;</span>
+            </div>
+            <input
+              id="angle-slider"
+              type="range"
+              min="0"
+              max="90"
+              step="0.5"
+              value="45"
+              class="range-input"
+            />
+          </div>
+
+          <div class="numeric-row">
+            <div class="numeric-field">
+              <label for="height-input">HEIGHT H<sub>0</sub> (M)</label>
+              <input
+                id="height-input"
+                type="number"
+                min="0"
+                max="500"
+                step="0.5"
+                value="0"
+              />
+            </div>
+
+            <div class="numeric-field">
+              <label for="gravity-input">GRAVITY G (M/S&sup2;)</label>
+              <input
+                id="gravity-input"
+                type="number"
+                min="0.1"
+                max="50"
+                step="0.01"
+                value="9.81"
+              />
+            </div>
+          </div>
+
+          <div class="engine-badge" title="Computations mirrored by C99 physics module in c/projectile.c">
+            <span class="badge-dot"></span>
+            <span>Ideal Kinematics &bull; C99 Engine Ready</span>
+          </div>
+        </aside>
+
+        <!-- Right Column: Trajectory, Results, Worked Solution, Equations, C Code -->
+        <div class="main-column">
+          <!-- Trajectory Canvas Card -->
+          <section class="card trajectory-card" aria-label="Projectile Trajectory Plot">
+            <div class="card-header-row">
+              <h2 class="card-title">Trajectory</h2>
+              <div class="legend">
+                <span class="legend-line"></span>
+                <span>Parabolic trajectory</span>
+              </div>
+            </div>
+
+            <div class="canvas-container">
+              <canvas id="trajectory-canvas"></canvas>
+            </div>
+
+            <div class="playback-bar">
+              <button type="button" id="play-btn" class="play-btn">Play</button>
+              <input
+                id="time-slider"
+                type="range"
+                min="0"
+                max="4.3248"
+                step="0.001"
+                value="4.3248"
+                class="range-input time-range"
+                aria-label="Simulation time"
+              />
+              <span id="time-readout" class="time-readout">t = 4.32 s</span>
+            </div>
+          </section>
+
+          <!-- Results Card -->
+          <section class="card results-card" aria-label="Kinematics Results">
+            <h2 class="card-title">Results</h2>
+            <table class="results-table">
+              <thead>
+                <tr>
+                  <th>QUANTITY</th>
+                  <th>VALUE</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Time of flight</td>
+                  <td id="res-time" class="res-val">4.32 s</td>
+                </tr>
+                <tr>
+                  <td>Horizontal range</td>
+                  <td id="res-range" class="res-val">91.74 m</td>
+                </tr>
+                <tr>
+                  <td>Maximum height</td>
+                  <td id="res-height" class="res-val">22.94 m</td>
+                </tr>
+                <tr>
+                  <td>Impact speed</td>
+                  <td id="res-speed" class="res-val">30.00 m/s</td>
+                </tr>
+                <tr>
+                  <td>Impact angle below horizontal</td>
+                  <td id="res-angle" class="res-val">45.0 &deg;</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <!-- Worked Solution Card -->
+          <section class="card solution-card" aria-label="Worked Solution">
+            <h2 class="card-title">Worked solution</h2>
+            <ol id="worked-solution-list" class="solution-list"></ol>
+          </section>
+
+          <!-- Equations Used Card -->
+          <section class="card equations-card" aria-label="Equations Used">
+            <h2 class="card-title">Equations used</h2>
+            <div class="equations-grid">
+              <div class="eq-tile">
+                <div class="eq-label">COMPONENTS</div>
+                <div class="eq-formula">v<sub>x</sub> = v<sub>0</sub>cos&theta;, v<sub>y</sub> = v<sub>0</sub>sin&theta;</div>
+              </div>
+              <div class="eq-tile">
+                <div class="eq-label">POSITION</div>
+                <div class="eq-formula">x = v<sub>x</sub>t, y = h<sub>0</sub> + v<sub>y</sub>t &minus; &frac12;gt&sup2;</div>
+              </div>
+              <div class="eq-tile">
+                <div class="eq-label">TIME OF FLIGHT</div>
+                <div class="eq-formula">T = (v<sub>y</sub> + &radic;(v<sub>y</sub>&sup2; + 2gh<sub>0</sub>)) / g</div>
+              </div>
+              <div class="eq-tile">
+                <div class="eq-label">RANGE</div>
+                <div class="eq-formula">R = v<sub>x</sub>T</div>
+              </div>
+              <div class="eq-tile">
+                <div class="eq-label">MAXIMUM HEIGHT</div>
+                <div class="eq-formula">H = h<sub>0</sub> + v<sub>y</sub>&sup2; / 2g</div>
+              </div>
+              <div class="eq-tile">
+                <div class="eq-label">IMPACT SPEED</div>
+                <div class="eq-formula">v = &radic;(v<sub>x</sub>&sup2; + (v<sub>y</sub> &minus; gT)&sup2;)</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- C Language Physics Engine Integration Card -->
+          <section class="card c-engine-card" aria-label="C Language Implementation">
+            <div class="card-header-row">
+              <h2 class="card-title">C Language Physics Engine</h2>
+              <div class="c-tabs" role="tablist">
+                <button type="button" class="c-tab active" data-tab="cli">Live CLI Output</button>
+                <button type="button" class="c-tab" data-tab="source">c/projectile.c</button>
+                <button type="button" class="c-tab" data-tab="header">c/projectile.h</button>
+              </div>
+            </div>
+
+            <p class="c-desc">
+              The repository includes a standalone ANSI/C99 solver in <code>c/projectile.c</code> and
+              <code>c/main.c</code> that computes the exact same ideal parabolic kinematics shown above.
+            </p>
+
+            <div id="c-panel-cli" class="c-panel active">
+              <div class="code-toolbar">
+                <span class="code-caption">Compile &amp; run for current slider values</span>
+                <button type="button" id="copy-cli-btn" class="copy-btn">Copy command</button>
+              </div>
+              <pre id="c-cli-command" class="code-block"></pre>
+              <div class="code-caption output-caption">Expected C stdout</div>
+              <pre id="c-cli-output" class="code-block output-block"></pre>
+            </div>
+
+            <div id="c-panel-source" class="c-panel">
+              <div class="code-toolbar">
+                <span class="code-caption">c/projectile.c</span>
+                <button type="button" class="copy-btn" data-copy-target="c-source-code">Copy C source</button>
+              </div>
+              <pre id="c-source-code" class="code-block"></pre>
+            </div>
+
+            <div id="c-panel-header" class="c-panel">
+              <div class="code-toolbar">
+                <span class="code-caption">c/projectile.h</span>
+                <button type="button" class="copy-btn" data-copy-target="c-header-code">Copy C header</button>
+              </div>
+              <pre id="c-header-code" class="code-block"></pre>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/projectile.js"></script>
+</body>
+</html>
